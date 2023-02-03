@@ -1,6 +1,5 @@
 Welcome to the assignment1Info2300 wiki!
 
-
 A capstone client may want you to use a private repository for a number of reasons. 
 
 -Security-
