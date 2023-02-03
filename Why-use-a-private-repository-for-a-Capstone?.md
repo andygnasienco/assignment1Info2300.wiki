@@ -18,3 +18,12 @@ accessible. The only logical choice then would be to make the repository private
 just access it.
 
 -Contrast With Open Source-
+
+So why would a project decide to go open source? The biggest advantage would be that you would have 
+a much larger community of people who is able to contribute to a project and suggest changes to a 
+project. If you do not have a lot of money as a company, this could be a good way to help your project
+to develop without the same level of capital as a proprietary project. Consider that, it would be very 
+difficult for a company to match the capital of something like Microsoft and Windows, but a large and
+passionate community has managed to develop Linux as a viable platform. There is also a level of resilience
+to an open source project, if the main project ceases development, work can still continue in the form of 
+forks and branches to continue the project. 
